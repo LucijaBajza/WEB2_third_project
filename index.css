@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #736c6c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Helvetica, Verdana, Arial, sans-serif;
+}
+
+canvas {
+  display: block;
+  border: 5px solid white;
+}
